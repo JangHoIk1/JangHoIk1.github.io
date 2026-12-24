@@ -1,0 +1,3 @@
+# ads.txt — Google AdSense 게시자 ID (Publisher ID: ca-pub-8363592531094246)
+# 참고: https://support.google.com/adsense/answer/12171612
+google.com, pub-8363592531094246, DIRECT, f08c47fec0942fa0
