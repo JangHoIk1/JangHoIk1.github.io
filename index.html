@@ -3,11 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>머니툴스 — 무료 돈 계산기 허브 (셀러 마진·연말정산·실수령액·퇴직금·대출·적금)</title>
-  <meta name="description" content="머니툴스는 셀러와 직장인이 돈 계산을 3초 안에 끝낼 수 있도록 만든 무료 계산기 사이트입니다. 셀러 마진, 연말정산 환급, 연봉 실수령액, 퇴직금·주휴수당, 대출 이자, 적금·배당 세후 계산기 6종을 무료로 제공합니다.">
+  <title>머니툴스 | 연봉 실수령액, 연말정산, 셀러 마진 계산기 33종</title>
+  <meta name="description" content="2026년과 2027년 월급 실수령액을 비교하고, 연말정산 공제액과 쇼핑몰 판매 수익을 계산하세요. 대출 상환, 적금, 퇴직금 등 33개 무료 계산기를 한곳에 모았습니다.">
+  <meta property="og:title" content="머니툴스 | 무료 생활비·급여·판매 수익 계산기">
+  <meta property="og:url" content="https://janghoik1.github.io/">
+  <meta property="og:description" content="월급, 연말정산, 대출, 온라인 판매 수익을 계산하는 무료 도구 33종">
   <meta name="theme-color" content="#1d4ed8">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231d4ed8'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial, sans-serif' font-weight='700' text-anchor='middle' fill='white'%3E%E2%82%A9%3C/text%3E%3C/svg%3E">
-  <link rel="canonical" href="https://janghoik1.github.io/Web-Programming/">
+  <link rel="canonical" href="https://janghoik1.github.io/">
 
   <!-- Google AdSense 사이트 소유 확인·광고 로더 (게시자 ID: pub-8363592531094246) -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8363592531094246" crossorigin="anonymous"></script>
@@ -25,6 +28,11 @@
     .card h2 { font-size: 1.05rem; margin: 0 0 6px; color: var(--brand); }
     .card p { margin:0; font-size: .92rem; color: var(--muted); }
     .cta { display:inline-block; margin: 26px 0 8px; background: var(--brand); color:#fff; text-decoration:none; padding: 12px 20px; border-radius: 10px; font-weight: 700; }
+    .groups { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1rem; }
+    .groups h3 { font-size:1rem; margin:0 0 .4rem; }
+    .groups ul { padding-left:1.2rem; margin:0; }
+    .groups a { color:var(--brand); display:inline-block; padding:.22rem 0; }
+    .card:focus-visible, a:focus-visible { outline:3px solid var(--brand); outline-offset:4px; }
     .notice { font-size: .85rem; color: var(--muted); margin-top: 30px; }
     footer { border-top:1px solid var(--line); padding: 20px; text-align:center; font-size: .85rem; color: var(--muted); }
     footer a { color: var(--muted); }
@@ -33,37 +41,90 @@
 <body>
   <main>
     <h1>머니툴스 (MoneyTools)</h1>
-    <p class="lead">셀러와 직장인의 돈 계산을 3초 안에 끝내는 무료 계산기 허브입니다. 회원가입·로그인 없이 브라우저에서만 계산합니다.</p>
+    <p class="lead">월급에서 얼마가 남는지, 대출을 갚을 때 이자가 얼마나 드는지, 판매 후 손에 쥐는 돈은 얼마인지 계산해 보세요. 회원가입 없이 쓸 수 있는 무료 계산기 33종입니다.</p>
 
-    <a class="cta" href="https://janghoik1.github.io/Web-Programming/">계산기 허브 열기 →</a>
+    <a class="cta" href="https://janghoik1.github.io/Web-Programming/">전체 계산기에서 검색하기 →</a>
 
+    <h2>바로 계산하기</h2>
     <div class="grid">
-      <a class="card" href="https://janghoik1.github.io/Web-Programming/#seller">
+      <a class="card" href="https://janghoik1.github.io/Web-Programming/seller.html">
         <h2>셀러 마진·부가세 계산기</h2>
         <p>쿠팡·스마트스토어 판매가에서 수수료·원가·배송비를 빼고 마진율과 권장 판매가를 계산합니다.</p>
       </a>
-      <a class="card" href="https://janghoik1.github.io/Web-Programming/#yearend">
+      <a class="card" href="https://janghoik1.github.io/Web-Programming/yearend.html">
         <h2>연말정산 환급 체크</h2>
         <p>카드 25% 문턱, 연금저축·IRP, 기부금 세액공제를 반영한 예상 환급액을 확인합니다.</p>
       </a>
-      <a class="card" href="https://janghoik1.github.io/Web-Programming/#salary">
+      <a class="card" href="https://janghoik1.github.io/Web-Programming/salary.html">
         <h2>연봉·월급 실수령액</h2>
-        <p>2026년과 2027년 4대보험 요율을 비교한 간이 실수령액을 계산합니다.</p>
+        <p>연봉이 같을 때 2026년과 2027년의 예상 월 실수령액 차이를 확인합니다.</p>
       </a>
-      <a class="card" href="https://janghoik1.github.io/Web-Programming/#severance">
+      <a class="card" href="https://janghoik1.github.io/Web-Programming/severance.html">
         <h2>퇴직금·주휴수당 계산기</h2>
         <p>근속일수·최근 3개월 급여 기준 퇴직금과 시급·주 근무시간 기준 주휴수당을 계산합니다.</p>
       </a>
-      <a class="card" href="https://janghoik1.github.io/Web-Programming/#loan">
+      <a class="card" href="https://janghoik1.github.io/Web-Programming/loan.html">
         <h2>대출 이자·상환 계산기</h2>
         <p>원리금균등·원금균등·만기일시 상환 방식을 비교해 월 상환액과 총 이자를 보여줍니다.</p>
       </a>
-      <a class="card" href="https://janghoik1.github.io/Web-Programming/#savings">
+      <a class="card" href="https://janghoik1.github.io/Web-Programming/savings.html">
         <h2>적금·복리·배당 세후 계산기</h2>
-        <p>일반과세 15.4%와 ISA 분리과세 9.9%를 비교한 세후 수익을 계산합니다.</p>
+        <p>월 납입금과 금리를 입력하고 과세 방식에 따른 세후 수익을 비교합니다.</p>
       </a>
     </div>
 
+    <h2>주제별로 찾기</h2>
+    <nav class="groups" aria-label="주제별 계산기">
+      <section><h3>급여와 근로</h3>
+        <ul>
+          <li><a href="https://janghoik1.github.io/Web-Programming/salary.html">실수령액 계산기</a></li>
+          <li><a href="https://janghoik1.github.io/Web-Programming/pay-convert.html">시급·일급·주급·월급·연봉 환산 계산기</a></li>
+          <li><a href="https://janghoik1.github.io/Web-Programming/parttime.html">주휴수당·알바 급여 계산기</a></li>
+          <li><a href="https://janghoik1.github.io/Web-Programming/insurance.html">4대보험 부담금 계산기</a></li>
+          <li><a href="https://janghoik1.github.io/Web-Programming/severance.html">퇴직금·주휴수당 계산기</a></li>
+          <li><a href="https://janghoik1.github.io/Web-Programming/annual-leave.html">연차수당·연차휴가 계산기</a></li>
+          <li><a href="https://janghoik1.github.io/Web-Programming/unemployment.html">실업급여 모의 계산기</a></li>
+          <li><a href="https://janghoik1.github.io/Web-Programming/work-credit.html">근로장려금·자녀장려금 모의계산기</a></li>
+        </ul>
+      </section>
+      <section><h3>연말정산과 세금</h3>
+        <ul>
+          <li><a href="https://janghoik1.github.io/Web-Programming/yearend.html">연말정산 계산기</a></li>
+          <li><a href="https://janghoik1.github.io/Web-Programming/yearend2027.html">연말정산 카드·월세·의료비 계산기</a></li>
+          <li><a href="https://janghoik1.github.io/Web-Programming/card-deduction.html">카드 소득공제 최적화 계산기</a></li>
+          <li><a href="https://janghoik1.github.io/Web-Programming/tax2027.html">종합소득세 간이 계산기</a></li>
+          <li><a href="https://janghoik1.github.io/Web-Programming/gift.html">증여세 간이 계산기</a></li>
+          <li><a href="https://janghoik1.github.io/Web-Programming/gift-tax.html">증여세 면제한도·절세 시뮬레이터 계산기</a></li>
+          <li><a href="https://janghoik1.github.io/Web-Programming/inheritance.html">상속세 계산기</a></li>
+          <li><a href="https://janghoik1.github.io/Web-Programming/capital-gains.html">해외주식 양도소득세 계산기</a></li>
+        </ul>
+      </section>
+      <section><h3>주거와 대출</h3>
+        <ul>
+          <li><a href="https://janghoik1.github.io/Web-Programming/loan.html">대출 이자 계산기</a></li>
+          <li><a href="https://janghoik1.github.io/Web-Programming/refinance.html">대환대출 갈아타기 계산기</a></li>
+          <li><a href="https://janghoik1.github.io/Web-Programming/mortgage-early.html">주택담보대출 중도상환·조기상환 계산기</a></li>
+          <li><a href="https://janghoik1.github.io/Web-Programming/dsr.html">주담대·스트레스 DSR 계산기</a></li>
+          <li><a href="https://janghoik1.github.io/Web-Programming/housing.html">청약 가점 계산기</a></li>
+          <li><a href="https://janghoik1.github.io/Web-Programming/jeonse.html">전월세 전환율·보증금 계산기</a></li>
+          <li><a href="https://janghoik1.github.io/Web-Programming/jeonse-ins.html">전세보증금 반환보증·안전도 계산기</a></li>
+          <li><a href="https://janghoik1.github.io/Web-Programming/jeonse-loan.html">전세자금대출 이자·한도 비교 계산기</a></li>
+          <li><a href="https://janghoik1.github.io/Web-Programming/broker-tax.html">부동산 중개보수·취득세 통합 계산기</a></li>
+        </ul>
+      </section>
+      <section><h3>저축·판매·자동차</h3>
+        <ul>
+          <li><a href="https://janghoik1.github.io/Web-Programming/savings.html">적금·배당 세후 계산기</a></li>
+          <li><a href="https://janghoik1.github.io/Web-Programming/compound.html">복리·적립식 투자 계산기</a></li>
+          <li><a href="https://janghoik1.github.io/Web-Programming/pension.html">연금저축·IRP 세액공제 계산기</a></li>
+          <li><a href="https://janghoik1.github.io/Web-Programming/retirement-pension.html">퇴직연금 DB·DC·퇴직소득세 계산기</a></li>
+          <li><a href="https://janghoik1.github.io/Web-Programming/dividend-fire.html">배당금 월수령·FIRE 목표자산 계산기</a></li>
+          <li><a href="https://janghoik1.github.io/Web-Programming/seller.html">셀러 마진 계산기</a></li>
+          <li><a href="https://janghoik1.github.io/Web-Programming/vat-seller.html">간이·일반과세 부가세 비교 계산기</a></li>
+          <li><a href="https://janghoik1.github.io/Web-Programming/auto.html">자동차 취득세·할부 계산기</a></li>
+        </ul>
+      </section>
+    </nav>
     <p class="notice">계산 결과는 공개된 세법·요율을 바탕으로 한 참고용 추정치이며 세무·법률·투자 자문이 아닙니다.
       <a href="https://janghoik1.github.io/Web-Programming/#about">사이트 소개</a> ·
       <a href="https://janghoik1.github.io/Web-Programming/#privacy">개인정보처리방침</a> ·

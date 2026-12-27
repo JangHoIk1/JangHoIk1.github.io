@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://janghoik1.github.io/Web-Programming/sitemap.xml
+Sitemap: https://janghoik1.github.io/sitemap.xml
